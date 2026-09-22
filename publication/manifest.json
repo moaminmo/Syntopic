@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-09-19",
+  "environment": "Windows x64",
+  "scope": "Footprint/extrusion Booleans and a limited IFC subset; not a general solid-modeling kernel or complete language-model GraphRAG pipeline.",
+  "reproduce": "python samples/publication_demo.py",
+  "figure_is_host_screenshot": false,
+  "sha256": {
+    "publication/demo.json": "e1089686248b7a707a8067382cb6c59156be05feedd7c6be8a0266e0ade3883a",
+    "publication/evidence.png": "c5844d303ff0239a1bcd77abe2aeacd69755887b50e3c08a3da7cd50ac17955d",
+    "publication/evidence.svg": "c255cb721b1a1417d8b40c9513fcfa4716f53ce43dd766e48666b7a9857aa0de",
+    "publication/figure-config.json": "5aaa5ec60e080526998f1fe6ddd44a517548826c2219aba518e2e2a9b75bbec2",
+    "publication/graph.cypher": "275962a81afd125672fbfad28189a43b068123ff412ccd9a9e6214c7308725dd",
+    "publication/linkedin.md": "ea1aa79fd64016c96b4c4d1f91ba5bb435b2ce38a73cfe2d71a37275be6d6472",
+    "publication/README.md": "52fb157d875a3a5fe55a6c7e3e4ec4e7cd9db93439a8d4a7709dbb3400c9a0a4",
+    "publication/render_figure.py": "9d3a0898bd3a07033166d30fdc9c22053870e2714811baa754e0a30583f164d0",
+    "publication/requirements.txt": "b0aff417d12e0c140fecc7a5a7f88545960a1d6550109fefdc49110e04189292",
+    "samples/publication_demo.py": "59e34834297e277f82c9e55728ed4ba3c2bf7f734a97cdbddf85c397d3302496"
+  }
+}

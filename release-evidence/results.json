@@ -1,0 +1,10 @@
+[
+  {
+    "check": "Syntopic_tests",
+    "exit_code": 0,
+    "rust_test_count": null,
+    "result_lines": [
+      "20 passed in 0.63s"
+    ]
+  }
+]

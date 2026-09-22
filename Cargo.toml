@@ -1,0 +1,19 @@
+[package]
+name = "syntopic-aec"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "syntopic"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.29.0", features = ["py-clone"] }
+rayon = "1.10.0"
+geo = "0.29.1"
+rstar = "0.12.0"
+serde_json = "1"
+
+
+[features]
+abi3-py39 = ["pyo3/abi3-py39", "pyo3/py-clone"]

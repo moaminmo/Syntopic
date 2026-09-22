@@ -1,0 +1,30 @@
+{
+  "title": "Syntopic",
+  "headline": "Turn spatial relationships into queries",
+  "subtitle": "Actual Rust graph routing through the Python API",
+  "accent": "#91d98b",
+  "cards": [
+    [
+      "0 → 2 → 4 → 3",
+      "Computed shortest route"
+    ],
+    [
+      "2.00 units",
+      "Euclidean route length"
+    ],
+    [
+      "Zero-length edge",
+      "Distinct nodes 2 and 4 coincide"
+    ]
+  ],
+  "summary": "The exported spatial graph chooses the shorter Euclidean route and correctly traverses a zero-length edge between distinct nodes. The same run retains the graph data and Cypher output.",
+  "features": [
+    "Mesh cleaning, volume centroids and spatial adjacency construction.",
+    "Hole-preserving footprint/extrusion operations within their documented domain.",
+    "Heap-based shortest paths, attributed graphs and COMPAS/Python integration."
+  ],
+  "command": "python samples/publication_demo.py",
+  "data": "demo.json",
+  "scope": "Footprint/extrusion Booleans and a limited IFC subset; not a general solid-modeling kernel or complete language-model GraphRAG pipeline.",
+  "post": "Syntopic explores how architectural geometry can become a queryable spatial graph.\n\nThe Rust core covers mesh cleaning, volume-centroid calculations, adjacency, bounded extrusion operations and shortest-path queries. Python and COMPAS bridges connect the results to a design workflow, while graph attributes can be exported as Cypher.\n\nIn the attached headless example, the solver selects route 0–2–4–3 and handles a zero-length edge between two distinct, coincident nodes. Both the graph data and the exported query statements are retained.\n\nThe scope is deliberate: the extrusion operations are not a general 3D Boolean kernel. I am sharing the implemented geometry contracts, tests and examples so the graph can be inspected as carefully as the geometry behind it.\n\n#SpatialComputing #ComputationalDesign #GraphAlgorithms #RustLang"
+}

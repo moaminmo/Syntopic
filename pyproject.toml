@@ -1,0 +1,17 @@
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[tool.maturin]
+# فراخوانی ویژگی بومی پروژه که به صورت زنجیره‌ای تمام وابستگی‌ها را فعال می‌کند
+features = ["abi3-py39", "pyo3/extension-module"]
+python-source = "python"
+module-name = "syntopic.syntopic"
+
+[project]
+name = "syntopic-aec"
+version = "0.1.0"
+requires-python = ">=3.9"
+description = "Experimental spatial adjacency graphs for architectural meshes"
+readme = "README.md"
+authors = [{name = "Mohammad Amin Moradi"}]
