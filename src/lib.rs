@@ -1152,7 +1152,7 @@ impl SpatialRegistry {
                         [max_x + tolerance, max_y + tolerance, max_z + tolerance],
                     );
 
-                    let candidates = rtree.locate_in_envelope_intersecting(&query_aabb);
+                    let candidates = rtree.locate_in_envelope_intersecting(query_aabb);
 
                     for candidate in candidates {
                         let j = candidate.mesh_index;
