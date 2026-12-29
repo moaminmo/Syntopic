@@ -1,10 +1,8 @@
 # Changelog
 
-## Unreleased — source release review, 2026-09-18
+## Unreleased — 2026-09-18
 
 Use deterministic binary-heap routing, stable Euclidean distances and explicit rejection of nonfinite route lengths. Added three regressions.
-
-Added a practical source-release guide, reproducible issue form and citation metadata; refreshed README navigation and evidence. See [SOURCE-RELEASE.md](SOURCE-RELEASE.md) for remaining acceptance gates.
 
 ## Unreleased — second review, 2026-09-16
 
